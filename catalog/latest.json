@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-21 17:57 UTC",
+  "generated": "2026-11-22 18:29 UTC",
   "reports": [
     {
       "upstream": "RikkaApps/Shizuku",
@@ -154,11 +154,29 @@
   ],
   "discovered": [
     {
-      "upstream": "alzahraramadhani/ShoFast",
+      "upstream": "wysebee/wysebee-agent-android",
       "license": "MIT",
-      "description": "Shopee Affiliate Video automation system: watermark-free TikTok downloader, Gemini AI captions, anti-bot random scheduling, and auto-upload with affiliate cart tagging via Android Accessibility Service.",
-      "updated": "2026-11-21T16:16:25Z",
+      "description": "Android app that pairs with Wysebee Cloud and lets one Wysebee agent operate the phone (read the screen, take screenshots, tap, type, swipe, open apps) through an accessibility service, only in the apps you allow. Never types into password fields or takes screenshots of banking or password apps.",
+      "updated": "2026-11-22T18:29:58Z",
       "stars": 0,
+      "forked": false,
+      "note": "Discovered for review. Not forked automatically."
+    },
+    {
+      "upstream": "neveSZ/onehz",
+      "license": "MIT",
+      "description": "Refresh-rate controller for Samsung and Xiaomi/Redmi/POCO displays via Shizuku. No root, no accessibility service. Tested on Galaxy S25+ and POCO X7 Pro.",
+      "updated": "2026-11-22T17:08:46Z",
+      "stars": 2,
+      "forked": false,
+      "note": "Discovered for review. Not forked automatically."
+    },
+    {
+      "upstream": "ScarletVonRosefall/Edge-Panel",
+      "license": "MIT",
+      "description": "Lightweight edge panel for Android 9 / ColorOS 6. Swipe in from the screen edge for volume sliders, screenshot, lock screen, and the power menu (restart / power off). Built in Kotlin as a single accessibility service with no dependencies, so it uses minimal RAM. Made for phones with broken physical buttons.",
+      "updated": "2026-11-22T14:27:33Z",
+      "stars": 1,
       "forked": false,
       "note": "Discovered for review. Not forked automatically."
     },
@@ -166,35 +184,17 @@
       "upstream": "nemarpuc/libaoahid",
       "license": "MIT",
       "description": "C11/C++20 host library with a stable C ABI: send HID input (keyboard, mouse, gamepad, touchscreen, pen) to an Android phone over USB via AOA 2.0. No root, no ADB, no accessibility service on the device.",
-      "updated": "2026-11-21T11:50:57Z",
+      "updated": "2026-11-22T03:04:07Z",
       "stars": 5,
       "forked": false,
       "note": "Discovered for review. Not forked automatically."
     },
     {
-      "upstream": "wysebee/wysebee-agent-android",
+      "upstream": "alzahraramadhani/ShoFast",
       "license": "MIT",
-      "description": "Android app that pairs with Wysebee Cloud and lets one Wysebee agent operate the phone (read the screen, take screenshots, tap, type, swipe, open apps) through an accessibility service, only in the apps you allow. Never types into password fields or takes screenshots of banking or password apps.",
-      "updated": "2026-11-21T00:30:43Z",
-      "stars": 0,
-      "forked": false,
-      "note": "Discovered for review. Not forked automatically."
-    },
-    {
-      "upstream": "Soham-Rao/hyperos-accessibility-keeper",
-      "license": "MIT",
-      "description": "Accessibility service keeper for user-selected Android apps. Currently tested on POCO F6 with HyperOS 3.",
-      "updated": "2026-11-19T20:24:29Z",
-      "stars": 0,
-      "forked": false,
-      "note": "Discovered for review. Not forked automatically."
-    },
-    {
-      "upstream": "bolivian-peru/android-peer-sdk",
-      "license": "MIT",
-      "description": "Android SDK for the Proxies.sx peer marketplace \u2014 share bandwidth from your phone, earn USDC on Solana. JitPack distribution, 3 lines to integrate, IP rotation via airplane-mode accessibility service.",
-      "updated": "2026-11-18T19:47:32Z",
-      "stars": 3,
+      "description": "Shopee Affiliate Video automation system: watermark-free TikTok downloader, Gemini AI captions, anti-bot random scheduling, and auto-upload with affiliate cart tagging via Android Accessibility Service.",
+      "updated": "2026-11-21T16:16:25Z",
+      "stars": 1,
       "forked": false,
       "note": "Discovered for review. Not forked automatically."
     },
@@ -212,7 +212,7 @@
       "license": "Apache-2.0",
       "description": "Local-first AI video dubbing pipeline: transcription, translation, speech synthesis and timing alignment.",
       "updated": "2026-11-21T00:21:29Z",
-      "stars": 95,
+      "stars": 98,
       "forked": false,
       "note": "Discovered for review. Not forked automatically."
     },
